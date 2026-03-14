@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Shiv Confectioners | Order Online</title>
+    <style>
+        :root {
+            --primary: #e67e22;
+            --dark: #2c3e50;
+            --whatsapp: #25D366;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f9f9f9; color: var(--dark); }
+
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 15px 8%; background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky; top: 0; z-index: 1000;
+        }
+
+        .section { padding: 50px 8%; }
+        .product-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;
+        }
+
+        .product-card {
+            background: white; border-radius: 12px; overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center;
+        }
+        .product-card img { width: 100%; height: 220px; object-fit: cover; }
+        .product-card h3 { padding: 20px; }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--whatsapp);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+        }
+        .whatsapp-float:hover { transform: scale(1.1); background-color: #128C7E; }
+
+        .map-box { width: 100%; height: 350px; border-radius: 12px; overflow: hidden; margin-top: 20px; }
+        iframe { width: 100%; height: 100%; border: none; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-size: 1.5rem; font-weight: bold; color: var(--primary);">SHREE SHIV</div>
+        <div style="font-weight: 600;">Govindpuram, Ghaziabad</div>
+    </nav>
+
+    <section class="section" id="products">
+        <h2 style="text-align: center; margin-bottom: 30px;">Our Specials</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1612392062631-94dd858cba88?auto=format&fit=crop&w=600&q=80" alt="Special Hotdog">
+                <h3>Special Veg Hotdog</h3>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Home Essentials">
+                <h3>Home Essentials (Aata & More)</h3>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=600&q=80" alt="Cakes">
+                <h3>Cakes & Pastries</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h3>Visit Our Shop</h3>
+        <p>H-26, H Block, Govindpuram, Ghaziabad</p>
+        <div class="map-box">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.641885854332!2d77.4816654!3d28.6704176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cf214736f5787%3A0x6334f59e66989472!2sGovindpuram%2C%20Ghaziabad%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000"></iframe>
+        </div>
+    </section>
+
+    <a href="
